@@ -1,0 +1,24 @@
+# temporary files
+tmp/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# build outputs
+dist/
+build/
+
+# dependency caches
+node_modules/
+
+# environment overrides
+.env
+.env.local
+secrets/
+
+# project instructions
+AGENTS.md
+
+# logs
+*.log
