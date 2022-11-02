@@ -1,0 +1,13 @@
+{
+  "name": "spark-transit",
+  "version": "0.1.0",
+  "description": "Personal idea compass that mixes moods, mediums, and micro-tasks for late-night solo work.",
+  "main": "src/sketch.js",
+  "type": "module",
+  "scripts": {
+    "sketch": "node src/sketch.js",
+    "test": "node tests/run.js"
+  },
+  "author": "rileyturnert",
+  "license": "MIT"
+}

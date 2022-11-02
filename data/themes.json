@@ -1,0 +1,20 @@
+[
+  {
+    "theme": "Nebula notes",
+    "tone": "reflective",
+    "medium": "handwritten journal",
+    "prompt": "Flag the question you've avoided all week and sketch a micro experiment to settle it."
+  },
+  {
+    "theme": "Tracker beats",
+    "tone": "optimistic",
+    "medium": "velocity storyboard",
+    "prompt": "Design a five-minute ritual that turns your commute into a brainstorming sprint."
+  },
+  {
+    "theme": "Circuit whispers",
+    "tone": "curious",
+    "medium": "lightning demo",
+    "prompt": "Capture the quirkiest detail you noticed in tech news—how could you remix it with your own focus?"
+  }
+]
