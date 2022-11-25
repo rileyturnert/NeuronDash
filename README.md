@@ -16,3 +16,16 @@ SparkTransit is a solo-maintained idea compass that helps me capture random crea
 - [x] CLI that prints themed sparks.
 - [ ] Add journaling mode with scheduled nudges.
 - [ ] Sync logs with a lightweight JSON store.
+
+## CLI reference
+
+- `npm run sketch` produces a fresh spark (calls `src/sketch.js`).
+- `npm run sketch -- --count 3` prints up to three sparks, separated by `---` markers.
+
+## Testing
+
+- Run `npm run test` to execute the lightweight smoke test under `tests/run.js`.
+
+## Notes
+
+- Usage hints live in `docs/usage.md` because I like to keep the CLI summary short.
