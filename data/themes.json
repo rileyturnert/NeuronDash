@@ -16,5 +16,17 @@
     "tone": "curious",
     "medium": "lightning demo",
     "prompt": "Capture the quirkiest detail you noticed in tech news—how could you remix it with your own focus?"
+  },
+  {
+    "theme": "Horizon loops",
+    "tone": "steady",
+    "medium": "field notebook",
+    "prompt": "List three mini habits that keep your attention on the thread you wanted to finish."
+  },
+  {
+    "theme": "Signal breaks",
+    "tone": "playful",
+    "medium": "mini whiteboard",
+    "prompt": "Sketch a metaphor for how your ideas travel from mind to keyboard during late-night coding."
   }
 ]
