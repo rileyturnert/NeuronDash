@@ -16,11 +16,13 @@ SparkTransit is a solo-maintained idea compass that helps me capture random crea
 - [x] CLI that prints themed sparks.
 - [ ] Add journaling mode with scheduled nudges.
 - [ ] Sync logs with a lightweight JSON store.
+- [x] Keep a simple logbook action that turns sparks into concrete verbs.
 
 ## CLI reference
 
 - `npm run sketch` produces a fresh spark (calls `src/sketch.js`).
 - `npm run sketch -- --count 3` prints up to three sparks, separated by `---` markers.
+- `node scripts/logSpark.js` bumps the latest spark into `logs/sparks.json` for manual review later.
 
 ## Testing
 
@@ -29,3 +31,4 @@ SparkTransit is a solo-maintained idea compass that helps me capture random crea
 ## Notes
 
 - Usage hints live in `docs/usage.md` because I like to keep the CLI summary short.
+- Module interactions are explained in `docs/architecture.md`, which keeps the mental map simple for future tweaks.
